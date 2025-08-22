@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>JS Inicio</title>
+  </head>
+  <body>
+    <h1 id="titulo">Hola mundo</h1>
+    <button id="btn">Haz clic</button>
+
+    <script>
+      // Esto aparece en la consola del navegador
+      console.log("Hola mundo desde JavaScript");
+
+      // Selecciona el botón y añade un evento de click
+      document.getElementById("btn").addEventListener("click", function() {
+        document.getElementById("titulo").textContent = "¡Hiciste clic!";
+      });
+    </script>
+  </body>
+</html>
